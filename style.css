@@ -143,6 +143,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .plan.plus .pro{background:var(--sheet);color:var(--ink)}
 .plan .note{font-size:15px;opacity:.85}
 .plan .btn.pri{justify-self:start}
+.plans-fine{margin:18px 0 0;font-size:14px;opacity:.8}
 @media (max-width:760px){.plans{grid-template-columns:1fr}}
 
 /* Private */
