@@ -213,3 +213,14 @@ main.doc .intro p{margin:0 0 12px}
 main.doc .intro .date{margin:0 0 12px}
 main.doc .intro .iphone{font-size:15.5px;color:var(--ink-mut)}
 @media (max-width:420px){main.doc .intro{grid-template-columns:92px minmax(0,1fr);gap:14px}main.doc .intro .what{font-size:16px}}
+
+/* Example videos: assets/js/video.js wraps each one in .vid and adds a Pause / Play button in the corner */
+.vid{position:relative;display:block}
+.vbtn{position:absolute;right:10px;bottom:10px;z-index:1;width:40px;height:40px;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid rgba(245,180,0,.8);background:rgba(20,16,8,.66);color:var(--gold);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.vbtn::before{content:"";width:13px;height:15px;margin-left:3px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+.vbtn[data-on="1"]::before{width:12px;height:14px;margin-left:0;clip-path:none;background:linear-gradient(90deg,currentColor 0 36%,transparent 36% 64%,currentColor 64%)}
+.vbtn:hover{background:rgba(20,16,8,.85)}
+.phone .vbtn{right:16px;bottom:16px}
+main.doc .intro .vbtn{right:6px;bottom:6px;width:32px;height:32px}
+main.doc .intro .vbtn::before{transform:scale(.85)}
+video[data-loop]{cursor:pointer}
