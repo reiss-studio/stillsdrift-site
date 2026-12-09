@@ -22,5 +22,5 @@ Do these when the Google Play listing is public. Each item is small.
 
 ## Ready-to-use descriptions
 - One line: StillsDrift is a free photo-to-video app that turns a few photos into a short moving video for Reels, Stories and Shorts.
-- Short: StillsDrift turns a few photos into a short moving video on your phone. Choose Scrolling Columns, Photo Wall or Slideshow, in 9:16, 1:1 or 16:9. Free, no account, works offline, and your photos are never uploaded.
-- Longer: StillsDrift is a free photo-to-video app made by the photographers of REISS Labs. Pick a few photos, mark the main subject (a face, a pet, a product) so every move keeps it in the frame, choose a look and a pace, and save the video to your gallery. It works offline, needs no account and never uploads your photos. The Free version includes every style and tool, with up to 3 photos at 720p and a small watermark.
+- Short: StillsDrift turns a few photos into a short moving video on your phone. Choose Scrolling Columns, Photo Wall or Slideshow, in 9:16, 4:5 or 1:1. Free, no account, works offline, and your photos are never uploaded.
+- Longer: StillsDrift is a free photo-to-video app made by the photographers of REISS Labs. Pick a few photos, mark the main subject (a face, a pet, a product) so every move keeps it in the frame, choose a look and a pace, and save the video to your gallery. It works offline, needs no account and never uploads your photos. The Free version makes videos of up to 5 photos in HD (720p), with a small watermark on the edge and an end card.
