@@ -15,7 +15,7 @@ Do these when the Google Play listing is public. Each item is small.
 
 ## Off the site (what AI assistants and search learn from)
 - [ ] Play listing: first line says "free photo-to-video app"; use the same words as the site.
-- [ ] Links to stillsdrift.com from: reiss.co.il, REISS STUDIO social profiles, the Play listing.
+- [ ] Links to stillsdrift.com from: the Play listing. (Not from the photo studio's site or social profiles: StillsDrift is not tied to the studio, owner 09.12.2026.)
 - [ ] A few honest mentions in places people ask "app to turn photos into video": relevant communities (read each one's self-promotion rules first), app-directory listings, short posts from real users.
 - [ ] Ask early testers for a Play review once the listing is public (no incentives).
 - [ ] App Store listing later: same wording.
@@ -23,4 +23,4 @@ Do these when the Google Play listing is public. Each item is small.
 ## Ready-to-use descriptions
 - One line: StillsDrift is a free photo-to-video app that turns a few photos into a short moving video for Reels, Stories and Shorts.
 - Short: StillsDrift turns a few photos into a short moving video on your phone. Choose Scrolling Columns, Photo Wall or Slideshow, in 9:16, 4:5 or 1:1. Free, no account, works offline, and your photos are never uploaded.
-- Longer: StillsDrift is a free photo-to-video app made by the photographers of REISS Labs. Pick a few photos, mark the main subject (a face, a pet, a product) so every move keeps it in the frame, choose a look and a pace, and save the video to your gallery. It works offline, needs no account and never uploads your photos. The Free version makes videos of up to 5 photos in HD (720p), with a small watermark on the edge and an end card.
+- Longer: StillsDrift is a free photo-to-video app made by REISS Labs, by a professional photographer. Pick a few photos, mark the main subject (a face, a pet, a product) so every move keeps it in the frame, choose a look and a pace, and save the video to your gallery. It works offline, needs no account and never uploads your photos. The Free version makes videos of up to 5 photos in HD (720p), with a small watermark on the edge and an end card.
