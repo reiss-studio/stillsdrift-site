@@ -214,6 +214,13 @@ main.doc .intro p{margin:0 0 12px}
 main.doc .intro .date{margin:0 0 12px}
 main.doc .intro .iphone{font-size:15.5px;color:var(--ink-mut)}
 @media (max-width:420px){main.doc .intro{grid-template-columns:92px minmax(0,1fr);gap:14px}main.doc .intro .what{font-size:16px}}
+/* iPhone waitlist: <html class="ios"> is set in index.html head on iPhone/iPad */
+.ios-only{display:none!important}
+.ios .ios-only{display:inline-flex!important}
+.ios span.ios-only{display:inline!important}
+.ios .not-ios{display:none!important}
+.ios-note{margin:14px 0 0;font-size:15px;color:var(--on-stage-mut)}
+.ios-note a{color:var(--sheet);font-weight:700}
 
 /* Example videos: assets/js/video.js wraps each one in .vid and adds a Pause / Play button in the corner */
 .vid{position:relative;display:block}
