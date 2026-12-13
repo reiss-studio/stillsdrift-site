@@ -84,7 +84,7 @@
      "name": "Which phones does it run on?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Android phones, through Google Play (testing now). An iPhone version is planned."
+      "text": "Android phones, through Google Play (testing now). An iPhone version is on the way: leave your email on the iPhone waitlist and we'll tell you when it's out."
      }
     },
     {
@@ -92,7 +92,7 @@
      "name": "Can I remove the watermark?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Free videos carry a small watermark on the edge and an end card. Plus has no watermark and no end card. It is coming soon; leave your email and we'll tell you when it's ready."
+      "text": "Free videos carry a small watermark on the edge and an end card. Plus has no watermark and no end card. It is coming soon."
      }
     },
     {
@@ -116,12 +116,14 @@
  ]
 }
 </script>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1))document.documentElement.classList.add('ios')</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="/"><img src="/assets/img/icon.svg" alt="" width="32" height="32">StillsDrift<span class="beta">Beta</span></a>
   <nav aria-label="Sections"><a href="#styles">Styles</a><a href="#how">How it works</a><a href="#free">Free &amp; Plus</a><a href="#faq">Questions</a></nav>
-  <a class="btn pill" href="/test.html">Join the test</a>
+  <a class="btn pill not-ios" href="/test.html">Join the test</a>
+  <a class="btn pill ios-only" href="https://docs.google.com/forms/d/e/1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw/viewform">iPhone waitlist</a>
 </div></header>
 
 <main>
@@ -131,8 +133,10 @@
     <p class="slogan">Ready in seconds. Yours in minutes.</p>
     <p class="lead">StillsDrift is a free photo-to-video app for your phone. Pick a few photos and get a short moving video for Reels, Stories and Shorts.</p>
     <div class="cta">
-      <a class="btn pri" href="/test.html">Join the Android test</a>
+      <a class="btn pri not-ios" href="/test.html">Join the Android test</a>
+      <a class="btn pri ios-only" href="https://docs.google.com/forms/d/e/1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw/viewform">Tell me when it's on iPhone</a>
     </div>
+    <p class="ios-note"><span class="ios-only">StillsDrift is on Android for now. Leave your email and we'll tell you when it lands on iPhone.</span><span class="not-ios">On iPhone? <a href="https://docs.google.com/forms/d/e/1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw/viewform">Join the iPhone waitlist</a>.</span></p>
     <div class="stores" aria-label="Stores">
       <span class="store"><small>Soon on</small>Google Play</span>
       <span class="store"><small>Later on the</small>App Store</span>
@@ -243,7 +247,6 @@
         <li>No watermark and no end card</li>
         <li>Wide 16:9, Wall Slideshow and Smooth loop</li>
       </ul>
-      <a class="btn pri" href="https://forms.gle/ixzU41wW5rAVhiVU9">Tell me when it's ready</a>
     </div>
     <div class="plan">
       <header><h3>Pro</h3><span class="pro">Coming soon</span></header>
@@ -286,8 +289,8 @@
   <div class="head"><span class="label">Questions</span><h2>Good to know</h2></div>
   <div class="faq">
     <details><summary>Where do my videos go?</summary><p>Tap Save. The video goes to your gallery, in an album called StillsDrift.</p></details>
-    <details><summary>Which phones does it run on?</summary><p>Android phones, through Google Play (testing now). An iPhone version is planned.</p></details>
-    <details><summary>Can I remove the watermark?</summary><p>Free videos carry a small watermark on the edge and an end card. Plus has no watermark and no end card. It is coming soon; <a href="https://forms.gle/ixzU41wW5rAVhiVU9">leave your email</a> and we'll tell you when it's ready.</p></details>
+    <details><summary>Which phones does it run on?</summary><p>Android phones, through Google Play (testing now). An iPhone version is on the way: <a href="https://docs.google.com/forms/d/e/1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw/viewform">join the iPhone waitlist</a> and we'll tell you when it's out.</p></details>
+    <details><summary>Can I remove the watermark?</summary><p>Free videos carry a small watermark on the edge and an end card. Plus has no watermark and no end card. It is coming soon.</p></details>
     <details><summary>Why does it say Beta?</summary><p>StillsDrift is new and still growing. If something doesn't work as it should, tell us at support@stillsdrift.com and we'll fix it.</p></details>
     <details><summary>Something went wrong. What now?</summary><p>Open the menu, tap Help and feedback, then Email the log. It is encrypted, it helps us fix the problem, and it never includes your photos.</p></details>
   </div>
@@ -299,13 +302,14 @@
     <h2>Made by a professional photographer.</h2>
     <p>StillsDrift is made by REISS Labs. Behind it is a professional photographer who shoots cars, food and products, and built StillsDrift to make photos move.</p>
   </div>
-  <a class="btn pri" href="/test.html">Join the Android test</a>
+  <a class="btn pri not-ios" href="/test.html">Join the Android test</a>
+  <a class="btn pri ios-only" href="https://docs.google.com/forms/d/e/1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw/viewform">Tell me when it's on iPhone</a>
 </div></section>
 </main>
 
 <footer class="foot"><div class="wrap">
   <span class="made"><img src="/assets/img/icon.svg" alt="" width="24" height="24"><span>StillsDrift is made by REISS Labs</span></span>
-  <nav aria-label="Site"><a href="/photos-to-video.html">Photos to video</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="mailto:support@stillsdrift.com">support@stillsdrift.com</a></nav>
+  <nav aria-label="Site"><a href="/photos-to-video.html">Photos to video</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="https://whatsapp.com/channel/0029Vb9wzCoBVJl4k79K1P1m">WhatsApp</a><a href="mailto:support@stillsdrift.com">support@stillsdrift.com</a></nav>
 </div></footer>
 </body>
 </html>
