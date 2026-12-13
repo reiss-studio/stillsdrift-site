@@ -7,7 +7,7 @@
 - Styles: Scrolling Columns, Photo Wall, Slideshow
 - Formats: 9:16 (Reels, Stories, Shorts), 4:5, 1:1 and more; wide 16:9 with Plus
 - Pace: calm, balanced or lively; mark the main subject so every move keeps it in the frame
-- Free version: every style and motion, up to 5 photos, HD (720p), a small watermark on the edge and an end card. Plus (up to 8 photos, Full HD, no watermark and no end card) and Pro (your logo, up to 20 photos, up to 4K) are coming
+- Free version: every style and motion, up to 5 photos, HD (720p), a small watermark on the edge and an end card. Plus (up to 8 photos, Full HD, no watermark and no end card) and Pro (your logo, every format in one tap, up to 20 photos, up to 4K) are coming
 - Private: the video is made on the phone, photos are never uploaded, works offline, no account
 
 ## Pages
