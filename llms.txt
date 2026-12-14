@@ -7,7 +7,11 @@
 - Styles: Scrolling Columns, Photo Wall, Slideshow
 - Formats: 9:16 (Reels, Stories, Shorts), 4:5, 1:1 and more; wide 16:9 with Plus
 - Pace: calm, balanced or lively; mark the main subject so every move keeps it in the frame
-- Free version: every style and motion, up to 5 photos, HD (720p), a small watermark on the edge and an end card. Plus (up to 8 photos, Full HD, no watermark and no end card) and Pro (your logo, every format in one tap, up to 20 photos, up to 4K) are coming
+- Free version: every style and motion, Focus, the dice and the six built-in songs; you can pick up to 8 photos and Free videos use 5; HD (720p), a small watermark on the edge and an end card
+- Plus and Pro are optional subscriptions through Google Play (monthly or yearly; Google Play shows the price in your currency). Plus: up to 8 photos, Full HD, no watermark and no end card. Pro: your logo, every format in one tap, up to 20 photos, up to 4K
+- Music: six built-in songs in the public domain (CC0), free to use in any video, also for a business; the video moves on the beat
+- Tilt: turn the whole picture a few degrees for a playful look
+- Made by REISS Labs, an independent studio. Support: support@stillsdrift.com
 - Private: the video is made on the phone, photos are never uploaded, works offline, no account
 
 ## Pages
