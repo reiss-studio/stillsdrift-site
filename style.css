@@ -109,6 +109,14 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .shapes span[aria-current]{background:var(--ink);color:var(--gold)}
 .shapes i{display:block;border:2px solid currentColor;border-radius:2px}
 
+/* What you can do: four real screenshots from the app, text beside each as live text */
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.feat{margin:0;display:grid;gap:10px;align-content:start}
+.feat img{width:100%;height:auto;aspect-ratio:540/1092;object-fit:cover;border-radius:var(--r);border:1px solid var(--stage-line);background:var(--stage-2)}
+.feat h3{font-size:21px;padding-top:6px}
+.feat p{font-size:15.5px;color:var(--on-stage-mut)}
+@media (max-width:860px){.feats{grid-template-columns:repeat(4,minmax(200px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding-inline:max(20px,env(safe-area-inset-left,0px))}.feat{scroll-snap-align:start}}
+
 /* How it works: a real sequence, drawn in the app's own parts */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;counter-reset:s;list-style:none;margin:0;padding:0}
 .steps li{display:grid;gap:14px;align-content:start;counter-increment:s}
