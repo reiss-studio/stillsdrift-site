@@ -7,18 +7,19 @@
 <title>StillsDrift</title>
 <!--
   The short address printed on stickers and flyers: stillsdrift.com/s/?src=sticker
-  It forwards to the page that matters now, keeping ?src=... so the source stays readable.
-  When the beta ends, change TARGET (and the two fallbacks below) to the Google Play page
-  or the home page. Every sticker already printed keeps working.
+  It forwards to the page that matters now. Since the public launch that is the Google Play page;
+  ?src=... rides along as Play's referrer (utm_source), so the source stays readable.
+  Before the launch it went to /test.html. Every sticker already printed keeps working.
 -->
-<meta http-equiv="refresh" content="0; url=/test.html?src=sticker">
-<link rel="canonical" href="https://stillsdrift.com/test.html">
+<meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker">
+<link rel="canonical" href="https://stillsdrift.com/">
 <script>
-  var TARGET = '/test.html';
-  location.replace(TARGET + (location.search || '?src=sticker') + location.hash);
+  var TARGET = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
+  var src = (location.search.match(/[?&]src=([^&#]*)/) || [, 'sticker'])[1];
+  location.replace(TARGET + '&referrer=' + encodeURIComponent('utm_source=' + decodeURIComponent(src)));
 </script>
 </head>
 <body style="font-family:system-ui,sans-serif;background:#F5B400;color:#1A1200;padding:24px">
-<p><a href="/test.html?src=sticker" style="color:#1A1200;font-weight:700">Continue to StillsDrift</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker" style="color:#1A1200;font-weight:700">Continue to StillsDrift on Google Play</a></p>
 </body>
 </html>
