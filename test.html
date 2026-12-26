@@ -11,6 +11,20 @@
 <link rel="canonical" href="https://stillsdrift.com/test.html">
 <meta name="description" content="StillsDrift is on Google Play. Not open in your country yet, or want new features first? Join the testers in three steps.">
 <script src="/assets/js/video.js" defer></script>
+<script>
+  // Arrived from the short link (/s/?src=...)? Keep the source on the Google Play links,
+  // as Play's referrer, so installs from here still count for that source.
+  (function () {
+    var q = location.search, get = function (n) { var m = q.match(new RegExp('[?&]' + n + '=([^&#]*)')); try { return m ? decodeURIComponent(m[1]) : ''; } catch (e) { return ''; } };
+    var src = get('src'); if (!src) return;
+    var ref = 'utm_source=' + encodeURIComponent(src) + '&utm_medium=' + encodeURIComponent(get('medium') || 'referral') +
+              '&utm_campaign=' + encodeURIComponent(get('campaign') || 'shortlink');
+    document.addEventListener('DOMContentLoaded', function () {
+      var links = document.querySelectorAll('a[href^="https://play.google.com/store/apps/details?id=com.stillsdrift.app"]');
+      for (var i = 0; i < links.length; i++) links[i].href = links[i].href.split('&referrer=')[0] + '&referrer=' + encodeURIComponent(ref);
+    });
+  })();
+</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
