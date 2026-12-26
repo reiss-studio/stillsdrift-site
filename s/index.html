@@ -6,20 +6,75 @@
 <meta name="robots" content="noindex">
 <title>StillsDrift</title>
 <!--
-  The short address printed on stickers and flyers: stillsdrift.com/s/?src=sticker
-  It forwards to the page that matters now. Since the public launch that is the Google Play page;
-  ?src=... rides along as Play's referrer (utm_source), so the source stays readable.
-  Before the launch it went to /test.html. Every sticker already printed keeps working.
+  The short address printed on stickers and flyers, and used in links from other apps:
+  stillsdrift.com/s/?src=sticker  (src names the source, for example funcalls).
+  Since the public launch it forwards to the Google Play page; ?src=... rides along as Play's
+  referrer, so the source stays readable. Google asks for utm_source, utm_medium and utm_campaign together
+  (missing ones show as "(not set)"), so all three are sent: source = src, medium = print for stickers and
+  referral otherwise, campaign = shortlink. ?medium=... and ?campaign=... can override them.
+  Every sticker already printed keeps working.
+
+  Country routing (added after the launch, while only some countries are open):
+  the phone's time zone tells roughly where the visitor is. Visitors whose time zone belongs to
+  an open country, or whose time zone is unknown, go to Google Play. Everyone else goes to
+  /test.html, which still shows the Google Play badge first and explains how to join the testers.
+  It is a guess (Google Play goes by the country of the Play account, not the location),
+  so nobody is blocked. When all countries are open, set ROUTE_BY_COUNTRY to false.
 -->
-<meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker">
+<noscript><meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker%26utm_medium%3Dprint%26utm_campaign%3Dshortlink"></noscript>
 <link rel="canonical" href="https://stillsdrift.com/">
 <script>
-  var TARGET = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
-  var src = (location.search.match(/[?&]src=([^&#]*)/) || [, 'sticker'])[1];
-  location.replace(TARGET + '&referrer=' + encodeURIComponent('utm_source=' + decodeURIComponent(src)));
+  var ROUTE_BY_COUNTRY = true;
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
+  var TESTERS = '/test.html';
+  // Open countries: Israel, United States, United Kingdom, Canada, Australia, New Zealand, Ireland.
+  var OPEN_PREFIX = ['Australia/', 'US/', 'Canada/', 'America/Indiana/', 'America/Kentucky/', 'America/North_Dakota/'];
+  var OPEN_ZONES = (
+    'Asia/Jerusalem Asia/Tel_Aviv Israel ' +
+    'Europe/London Europe/Belfast GB GB-Eire ' +
+    'Europe/Dublin Eire ' +
+    'Pacific/Auckland Pacific/Chatham NZ NZ-CHAT ' +
+    'America/New_York America/Detroit America/Chicago America/Menominee America/Denver America/Boise ' +
+    'America/Phoenix America/Los_Angeles America/Anchorage America/Juneau America/Sitka America/Metlakatla ' +
+    'America/Yakutat America/Nome America/Adak America/Fort_Wayne America/Indianapolis America/Louisville ' +
+    'America/Knox_IN America/Shiprock Navajo Pacific/Honolulu Pacific/Johnston EST5EDT CST6CDT MST7MDT PST8PDT ' +
+    'America/Toronto America/Montreal America/Vancouver America/Edmonton America/Winnipeg America/Halifax ' +
+    'America/St_Johns America/Regina America/Swift_Current America/Moncton America/Glace_Bay America/Goose_Bay ' +
+    'America/Whitehorse America/Dawson America/Dawson_Creek America/Fort_Nelson America/Creston ' +
+    'America/Cambridge_Bay America/Inuvik America/Iqaluit America/Rankin_Inlet America/Resolute ' +
+    'America/Yellowknife America/Atikokan America/Coral_Harbour America/Blanc-Sablon America/Nipigon ' +
+    'America/Thunder_Bay America/Rainy_River America/Pangnirtung'
+  ).split(' ');
+
+  function timeZone() {
+    try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; }
+  }
+  function isOpen(tz) {
+    if (!tz || tz === 'UTC' || tz.indexOf('Etc/') === 0) return true; // unknown: assume open
+    if (OPEN_ZONES.indexOf(tz) >= 0) return true;
+    for (var i = 0; i < OPEN_PREFIX.length; i++) if (tz.indexOf(OPEN_PREFIX[i]) === 0) return true;
+    return false;
+  }
+
+  function param(name, fallback) {
+    var m = location.search.match(new RegExp('[?&]' + name + '=([^&#]*)'));
+    try { return m && m[1] ? decodeURIComponent(m[1].replace(/\+/g, ' ')) : fallback; } catch (e) { return fallback; }
+  }
+  var src = param('src', 'sticker');
+  var medium = param('medium', src === 'sticker' ? 'print' : 'referral');
+  var campaign = param('campaign', 'shortlink');
+  if (!ROUTE_BY_COUNTRY || isOpen(timeZone())) {
+    var ref = 'utm_source=' + encodeURIComponent(src) + '&utm_medium=' + encodeURIComponent(medium) +
+              '&utm_campaign=' + encodeURIComponent(campaign);
+    location.replace(PLAY + '&referrer=' + encodeURIComponent(ref));
+  } else {
+    location.replace(TESTERS + '?src=' + encodeURIComponent(src) + '&medium=' + encodeURIComponent(medium) +
+                     '&campaign=' + encodeURIComponent(campaign));
+  }
 </script>
 </head>
 <body style="font-family:system-ui,sans-serif;background:#F5B400;color:#1A1200;padding:24px">
-<p><a href="https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker" style="color:#1A1200;font-weight:700">Continue to StillsDrift on Google Play</a></p>
+<p><a href="https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker%26utm_medium%3Dprint%26utm_campaign%3Dshortlink" style="color:#1A1200;font-weight:700">Continue to StillsDrift on Google Play</a></p>
+<p><a href="/test.html" style="color:#1A1200">Not available in your country yet? Join the testers</a></p>
 </body>
 </html>
