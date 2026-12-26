@@ -3,13 +3,14 @@
 Do these when the Google Play listing is public. Each item is small.
 
 ## On the site
-- [ ] `index.html`: replace the "Soon on Google Play" badge with a real link to the Play page.
-- [ ] `index.html` JSON-LD (`MobileApplication`): add `"downloadUrl"` and `"installUrl"` with the Play URL. Add `"sameAs"` (Play page, social profiles) to the `Organization`.
+Done in the launch-day PR (prepared 20.12.2026, merged on launch day): the BETA tag is gone from every page, and the header button on every page except `/test.html` says "Get the app" and opens the Play page.
+- [x] `index.html`: replace the "Soon on Google Play" badge with a real link to the Play page.
+- [x] `index.html` JSON-LD (`MobileApplication`): add `"downloadUrl"` and `"installUrl"` with the Play URL, and `"sameAs"` with the Play page (on the app, where it belongs). Social profiles on the `Organization` later, when there are any.
 - [ ] Add `aggregateRating` to the JSON-LD only when there are real Play ratings, and only matching what Play shows. Never invent it.
-- [ ] Change "Join the Android test" buttons to "Get it on Google Play" (index, closing section, guide pages). Keep `/test.html` working.
-- [ ] `/s/index.html`: change `TARGET` and the two fallbacks to the Play page (stickers keep working).
-- [ ] FAQ and JSON-LD FAQ: update "(testing now)" wording. Keep both in sync.
-- [ ] `llms.txt`: update the status line ("currently in testing").
+- [x] Change "Join the Android test" buttons to "Get it on Google Play" (index, closing section, guide pages). Keep `/test.html` working.
+- [x] `/s/index.html`: change `TARGET` and the two fallbacks to the Play page (stickers keep working).
+- [x] FAQ and JSON-LD FAQ: update "(testing now)" wording. Keep both in sync.
+- [x] `llms.txt`: update the status line ("currently in testing").
 - [ ] Add `<lastmod>` dates to `sitemap.xml` if pages change. Resubmit it in Search Console.
 - [ ] Search Console: request indexing for the home page and the three guide pages.
 
