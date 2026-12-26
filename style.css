@@ -244,3 +244,6 @@ main.doc .intro .iphone{font-size:15.5px;color:var(--ink-mut)}
 main.doc .intro .vbtn{right:6px;bottom:6px;width:32px;height:32px}
 main.doc .intro .vbtn::before{transform:scale(.85)}
 video[data-loop]{cursor:pointer}
+main.doc .store-get{margin:4px 0 14px}
+main.doc .store-get .badge-play{display:inline-block}
+main.doc .store-get .badge-play img{height:56px}
