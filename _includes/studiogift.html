@@ -7,13 +7,17 @@
   Short address: stillsdrift.com/studiogift (also STUDIOGIFT, StudioGift, Studiogift).
   To change where all of them lead, edit only the address after "url=" in the next line.
   The change is live within about 10 minutes (GitHub Pages lets browsers keep a page that long).
+  The visit is counted first (/assets/js/stats.js, at most about one second, none when stats are off);
+  the 2 in the next line is only a fallback for browsers without JavaScript.
   The spellings are listed in the studiogift folder, one small file each.
 -->
-<meta http-equiv="refresh" content="0; url=https://docs.google.com/forms/d/e/1FAIpQLSexDMWcoVejCw6AMYLgKt37to3SK14PUN0HC76O8h9zIc0wfw/viewform">
+<meta http-equiv="refresh" content="2; url=https://docs.google.com/forms/d/e/1FAIpQLSexDMWcoVejCw6AMYLgKt37to3SK14PUN0HC76O8h9zIc0wfw/viewform">
+<script>window.SD_STATS_NO_PAGEVIEW = true;</script>
+<script src="/assets/js/stats.js"></script>
 <script>
   // Same target, but without leaving this page in the Back history.
   var target = document.querySelector('meta[http-equiv="refresh"]').content.split('url=')[1];
-  location.replace(target);
+  if (window.SDStats) SDStats.leave(target); else location.replace(target);
 </script>
 <meta name="robots" content="noindex">
 <title>StillsDrift</title>
