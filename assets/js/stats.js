@@ -13,7 +13,7 @@
    Redirect pages (/s/, short addresses) call SDStats.leave(url) to count the visit before leaving:
    they wait at most about one second, and leave at once when stats are off. */
 (function () {
-  var ID = ''; // GA4 web stream Measurement ID (G-...). It is public by design (every page shows it). Empty = nothing is sent.
+  var ID = 'G-E5GR2EJLEG'; // GA4 web stream "stillsdrift.com website" (Measurement ID, public by design: every page shows it). Set to '' to send nothing.
   var KEY = 'sd_stats'; // 'yes' | 'no': the visitor's choice, kept on this device
   var PLAY = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
   var WAITLIST = '1FAIpQLSdRub00q5teK5DKipvCPWjmzTgTQeuPCLfSlpfM9qo3bAy7uw'; // the iPhone waitlist form
