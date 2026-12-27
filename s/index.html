@@ -20,9 +20,14 @@
   /test.html, which still shows the Google Play badge first and explains how to join the testers.
   It is a guess (Google Play goes by the country of the Play account, not the location),
   so nobody is blocked. When all countries are open, set ROUTE_BY_COUNTRY to false.
+
+  Visit count: /assets/js/stats.js counts the visit (source, and whether it went to the store or the
+  tester page) before leaving. It waits at most about one second, and leaves at once when stats are off.
 -->
 <noscript><meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker%26utm_medium%3Dprint%26utm_campaign%3Dshortlink"></noscript>
 <link rel="canonical" href="https://stillsdrift.com/">
+<script>window.SD_STATS_NO_PAGEVIEW = true;</script>
+<script src="/assets/js/stats.js"></script>
 <script>
   var ROUTE_BY_COUNTRY = true;
   var PLAY = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
@@ -63,14 +68,19 @@
   var src = param('src', 'sticker');
   var medium = param('medium', src === 'sticker' ? 'print' : 'referral');
   var campaign = param('campaign', 'shortlink');
-  if (!ROUTE_BY_COUNTRY || isOpen(timeZone())) {
+  var toStore = !ROUTE_BY_COUNTRY || isOpen(timeZone());
+  var target;
+  if (toStore) {
     var ref = 'utm_source=' + encodeURIComponent(src) + '&utm_medium=' + encodeURIComponent(medium) +
               '&utm_campaign=' + encodeURIComponent(campaign);
-    location.replace(PLAY + '&referrer=' + encodeURIComponent(ref));
+    target = PLAY + '&referrer=' + encodeURIComponent(ref);
   } else {
-    location.replace(TESTERS + '?src=' + encodeURIComponent(src) + '&medium=' + encodeURIComponent(medium) +
-                     '&campaign=' + encodeURIComponent(campaign));
+    target = TESTERS + '?src=' + encodeURIComponent(src) + '&medium=' + encodeURIComponent(medium) +
+             '&campaign=' + encodeURIComponent(campaign);
   }
+  var visit = { from: src, to: toStore ? 'store' : 'testers',
+                campaign_source: src, campaign_medium: medium, campaign_name: campaign };
+  if (window.SDStats) SDStats.leave(target, visit); else location.replace(target);
 </script>
 </head>
 <body style="font-family:system-ui,sans-serif;background:#F5B400;color:#1A1200;padding:24px">
