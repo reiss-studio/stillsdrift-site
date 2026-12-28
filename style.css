@@ -188,6 +188,7 @@ main.doc{padding-block:56px 72px;max-width:760px;color:var(--ink)}
 main.doc h1{font-size:clamp(36px,5vw,54px);margin:14px 0 10px}
 main.doc .date{color:var(--ink-mut);margin:0 0 36px;font-weight:600}
 main.doc h2{font:800 23px/1.2 var(--body);letter-spacing:-.01em;margin:40px 0 10px}
+main.doc h3{font-size:18.5px;line-height:1.3;margin:26px 0 6px;scroll-margin-top:84px}
 main.doc p,main.doc ul{color:var(--ink);margin:0 0 12px}
 main.doc li{margin:5px 0}
 main.doc a{color:var(--ink);font-weight:700}
@@ -254,3 +255,18 @@ main.doc .store-get .badge-play img{height:56px}
 .consent a{color:var(--ink);font-weight:800}
 .consent div{display:flex;gap:10px}
 .consent .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+/* Home: the dice, the story and the links to the text pages */
+.free-note{margin-top:18px;font-size:15.5px;color:var(--on-stage-mut);max-width:52ch}
+.dice{display:grid;grid-template-columns:200px minmax(0,1fr);gap:56px;align-items:center}
+.dice>div{display:grid;gap:16px;max-width:680px}
+.dice h2{font-size:clamp(32px,4.4vw,52px)}
+.dice p{font-size:18px;color:var(--on-stage-mut)}
+.die{width:100%;transform:rotate(-9deg)}
+.die rect{fill:var(--sheet)}
+.die circle{fill:var(--ink)}
+@media (max-width:760px){.dice{grid-template-columns:1fr;gap:30px}.die{width:92px}}
+.maker p a{color:var(--sheet);font-weight:700}
+.guides{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:40px;color:var(--on-stage-mut)}
+.guides a{color:var(--sheet);font-weight:700}
+.all-q{margin-top:28px}
