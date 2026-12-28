@@ -1,24 +1,28 @@
 # StillsDrift
 
-> StillsDrift is a free photo-to-video app for your phone. It turns a few photos into a short moving video for Reels, Stories and Shorts. It works offline, needs no account, and never uploads your photos. On Google Play for Android; an iPhone version is planned. Made by REISS Labs: behind it is a professional photographer.
+> StillsDrift is an Android app that turns a few photos into one short video with music, for Reels, Stories, Shorts and TikTok. It is free to use, works offline, needs no account, and never uploads your photos. On Google Play; an iPhone version is planned. Made by REISS Labs and started by a professional photographer.
 
 ## Key facts
 
 - Styles: Scrolling Columns, Photo Wall, Slideshow
 - Formats: 9:16 (Reels, Stories, Shorts), 4:5, 1:1 and more; wide 16:9 with Plus
 - Pace: calm, balanced or lively; mark the main subject so every move keeps it in the frame
-- Free version: every style and motion, Focus, the dice and the six built-in songs; you can pick up to 8 photos and Free videos use 5; HD (720p), a small watermark on the edge and an end card
+- Free version: every style and motion, Focus, the dice and the built-in music tracks; up to 5 photos in each video; HD (720p), a small watermark on the edge and an end card
 - Plus and Pro are optional subscriptions through Google Play (monthly or yearly; Google Play shows the price in your currency). Plus: up to 8 photos, Full HD, no watermark and no end card. Pro: your logo, every format in one tap, up to 12 photos, up to 4K
-- Music: six built-in songs in the public domain (CC0), free to use in any video, also for a business; the video moves on the beat
+- Dice: each tap makes a new version of the video from the same photos (style, shape, pace and movement); pin what you want to keep
+- Music: built-in music tracks released by their makers under CC0, so they may be used in videos for a business too; the video moves on the beat
+- Photos only: no video clips and no text tool. It does not generate or redraw anything in a photo; it moves the frame across it. The app is in English
 - Tilt: turn the whole picture a few degrees for a playful look
-- Made by REISS Labs, an independent studio. Support: support@stillsdrift.com
+- Made by REISS Labs. Support: support@stillsdrift.com
 - Private: the video is made on the phone, photos are never uploaded, works offline, no account
 
 ## Pages
 
 - [Home](https://stillsdrift.com/): what StillsDrift is, styles, plans, questions
-- [How to turn photos into a video on your phone](https://stillsdrift.com/photos-to-video.html)
-- [Photo videos for Reels, Stories and Shorts](https://stillsdrift.com/video-for-reels-stories-shorts.html)
+- [Questions and answers](https://stillsdrift.com/faq.html): price, watermark, music rights, privacy, sizes
+- [How StillsDrift began](https://stillsdrift.com/story.html): the photographer's story
+- [How to turn photos into a video on your Android phone](https://stillsdrift.com/photos-to-video.html)
+- [Photo videos for Reels, Stories, Shorts and TikTok](https://stillsdrift.com/video-for-reels-stories-shorts.html)
 - [A photo video maker that works offline, with no account](https://stillsdrift.com/offline-photo-video-maker.html)
 - [Get it on Google Play](https://play.google.com/store/apps/details?id=com.stillsdrift.app)
 - [Support](https://stillsdrift.com/support.html)

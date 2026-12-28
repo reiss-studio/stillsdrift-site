@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://stillsdrift.com/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://stillsdrift.com/support.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://stillsdrift.com/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://stillsdrift.com/faq.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://stillsdrift.com/story.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://stillsdrift.com/support.html</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://stillsdrift.com/privacy.html</loc></url>
   <url><loc>https://stillsdrift.com/terms.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://stillsdrift.com/delete-account.html</loc></url>
-  <url><loc>https://stillsdrift.com/photos-to-video.html</loc></url>
-  <url><loc>https://stillsdrift.com/video-for-reels-stories-shorts.html</loc></url>
-  <url><loc>https://stillsdrift.com/offline-photo-video-maker.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://stillsdrift.com/photos-to-video.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://stillsdrift.com/video-for-reels-stories-shorts.html</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://stillsdrift.com/offline-photo-video-maker.html</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
