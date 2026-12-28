@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<!--
+  Short address: stillsdrift.com/app (for general use).
+  It hands over to the short link /s/ with source "app", which counts the visit and sends the visitor
+  to the Google Play page with that source as Play's referrer (utm_source=app, utm_medium=referral,
+  utm_campaign=shortlink). Anything after ? on this address rides along, for example ?campaign=newyear.
+  To change the source, edit SRC and MEDIUM below and the two links that repeat them.
+-->
+<script>
+  var SRC = 'app', MEDIUM = 'referral';
+  var extra = location.search.replace(/^\?/, '');
+  location.replace('/s/?src=' + SRC + '&medium=' + MEDIUM + (extra ? '&' + extra : ''));
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/s/?src=app&amp;medium=referral"></noscript>
+<title>StillsDrift: still photos, moving stories</title>
+<meta name="description" content="A few photos in, a short moving video out. Made on your phone.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://stillsdrift.com/app">
+<meta property="og:title" content="StillsDrift: still photos, moving stories">
+<meta property="og:description" content="A few photos in, a short moving video out. Made on your phone.">
+<meta property="og:image" content="https://stillsdrift.com/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body style="font-family:system-ui,sans-serif;background:#F5B400;color:#1A1200;padding:24px">
+<p><a href="/s/?src=app&amp;medium=referral" style="color:#1A1200;font-weight:700">Continue to StillsDrift on Google Play</a></p>
+</body>
+</html>

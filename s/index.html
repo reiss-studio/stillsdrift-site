@@ -13,6 +13,8 @@
   (missing ones show as "(not set)"), so all three are sent: source = src, medium = print for stickers and
   referral otherwise, campaign = shortlink. ?medium=... and ?campaign=... can override them.
   Every sticker already printed keeps working.
+  Other short addresses hand over to this page with their own source: /app (app), /wa (whatsapp, medium social),
+  /tg (telegram, medium social); see app.html, wa.html, tg.html.
 
   Country routing: OFF since the app opened in all countries (ROUTE_BY_COUNTRY = false), so everyone
   goes to Google Play. The code is kept in case only some countries are open again: then set it to true
