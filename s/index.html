@@ -14,12 +14,11 @@
   referral otherwise, campaign = shortlink. ?medium=... and ?campaign=... can override them.
   Every sticker already printed keeps working.
 
-  Country routing (added after the launch, while only some countries are open):
-  the phone's time zone tells roughly where the visitor is. Visitors whose time zone belongs to
-  an open country, or whose time zone is unknown, go to Google Play. Everyone else goes to
-  /test.html, which still shows the Google Play badge first and explains how to join the testers.
-  It is a guess (Google Play goes by the country of the Play account, not the location),
-  so nobody is blocked. When all countries are open, set ROUTE_BY_COUNTRY to false.
+  Country routing: OFF since the app opened in all countries (ROUTE_BY_COUNTRY = false), so everyone
+  goes to Google Play. The code is kept in case only some countries are open again: then set it to true
+  and list the open countries' time zones below. When on, the phone's time zone tells roughly where the
+  visitor is; open countries (or an unknown time zone) go to Google Play, everyone else to /test.html.
+  It is a guess (Google Play goes by the country of the Play account, not the location).
 
   Visit count: /assets/js/stats.js counts the visit (source, and whether it went to the store or the
   tester page) before leaving. It waits at most about one second, and leaves at once when stats are off.
@@ -29,7 +28,7 @@
 <script>window.SD_STATS_NO_PAGEVIEW = true;</script>
 <script src="/assets/js/stats.js"></script>
 <script>
-  var ROUTE_BY_COUNTRY = true;
+  var ROUTE_BY_COUNTRY = false;
   var PLAY = 'https://play.google.com/store/apps/details?id=com.stillsdrift.app';
   var TESTERS = '/test.html';
   // Open countries: Israel, United States, United Kingdom, Canada, Australia, New Zealand, Ireland.
@@ -85,6 +84,5 @@
 </head>
 <body style="font-family:system-ui,sans-serif;background:#F5B400;color:#1A1200;padding:24px">
 <p><a href="https://play.google.com/store/apps/details?id=com.stillsdrift.app&amp;referrer=utm_source%3Dsticker%26utm_medium%3Dprint%26utm_campaign%3Dshortlink" style="color:#1A1200;font-weight:700">Continue to StillsDrift on Google Play</a></p>
-<p><a href="/test.html" style="color:#1A1200">Not available in your country yet? Join the testers</a></p>
 </body>
 </html>
